@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual Environment
+venv/
+env/
+.env
+.venv/
+
+# Editor directories
+.vscode/
+.idea/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Data and Artifacts (Scraped/Downloaded)
+Downloaded_pdf/
+Extraction/
+ISTS loss/
+
+# Logs and temporary output
+*.log
+broad_search_output.txt
+broad_search_output_utf8.txt
+found_rows.txt
+oa_search.txt
+trans_search_all.txt
